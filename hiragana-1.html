@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>平假名名師教室 第一部分</title>
+<meta name="claude:search" content="日文平假名學習教室，第一部分教あ行到な行共25個字。每個假名配一個台灣常見的日文字和記憶提示，日文女聲與中文男聲自動往下講解，可以暫停、調整速度、從某一行開始。暖橘色的大字卡片介面，像五十音字卡。">
+<meta property="og:title" content="平假名名師教室 第一部分（あ行～な行）">
+<meta property="og:description" content="從漢字和台灣常見的日文字，輕鬆記住平假名。">
+<style>
+:root{--bg:#fff7ec;--ink:#3a2a1e;--main:#d9534f;--main2:#f0a35e;--card:#ffffff;--soft:#fde7cf;--ok:#3f8f5a;--blue:#2f6fa8}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;overflow:hidden}
+.jp{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic","Meiryo","Noto Sans JP","Noto Sans CJK JP",sans-serif}
+.screen{position:fixed;inset:0;display:none;flex-direction:column}
+.screen.on{display:flex}
+button{font-family:inherit;cursor:pointer;border:none}
+
+/* ---------- 首頁 ---------- */
+#home{align-items:center;justify-content:center;padding:16px;gap:2.2vh;background:radial-gradient(circle at 50% 0%,#ffe2c4,#fff7ec 60%)}
+#home h1{margin:0;font-size:clamp(28px,7vw,48px);text-align:center;color:var(--main)}
+#home .sub{font-size:clamp(17px,4.4vw,24px);text-align:center;margin:0}
+#home .deco{font-size:clamp(40px,11vw,72px);letter-spacing:.15em;color:var(--main2)}
+#startBtn{background:var(--main);color:#fff;font-size:clamp(24px,6.5vw,36px);font-weight:700;padding:.55em 1.6em;border-radius:999px;box-shadow:0 6px 0 #a83b38}
+#startBtn:active{transform:translateY(4px);box-shadow:0 2px 0 #a83b38}
+.rowPick{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:620px}
+.rowPick p{width:100%;text-align:center;margin:0;font-size:clamp(16px,4vw,20px)}
+.rowPick button{background:#fff;border:3px solid var(--main2);border-radius:16px;padding:8px 14px;font-size:clamp(17px,4.4vw,22px);color:var(--ink);min-width:28%}
+.rowPick button b{font-size:1.25em;color:var(--main)}
+.guide{font-size:clamp(14px,3.6vw,17px);color:#6b5646;text-align:center;max-width:620px;line-height:1.6;margin:0}
+
+/* ---------- 教室 ---------- */
+#room{background:var(--bg)}
+.top{display:flex;flex-wrap:wrap;gap:6px;padding:8px;align-items:center;background:#fff;border-bottom:2px solid var(--soft)}
+.top button{background:var(--soft);color:var(--ink);border-radius:12px;padding:7px 10px;font-size:clamp(14px,3.6vw,17px);font-weight:700}
+.top button.hot{background:var(--main);color:#fff}
+.top button:disabled{opacity:.35}
+.top .spd{font-size:clamp(13px,3.4vw,16px);color:#6b5646;padding:0 2px}
+.top .gap{flex:1}
+@media (max-width:520px){.top{gap:4px;padding:6px;flex-wrap:nowrap}.top button{font-size:14px;padding:6px 7px;border-radius:10px;white-space:nowrap}.top .spd{font-size:13px;white-space:nowrap}.top .gap{display:none}}
+.rows{display:flex;gap:6px;padding:6px 8px;overflow:hidden;justify-content:center;flex-wrap:wrap}
+.rows button{background:#fff;border:2px solid #e8cfb4;border-radius:10px;padding:4px 10px;font-size:clamp(15px,3.8vw,19px);color:var(--ink)}
+.rows button.cur{background:var(--main2);border-color:var(--main2);color:#fff;font-weight:700}
+.stage{flex:1;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px 10px 10px;gap:1.6vh;min-height:0}
+
+/* 單字教學 */
+.teach{display:none;width:100%;max-width:980px;flex:1;min-height:0;gap:2vh;align-items:center;justify-content:center;flex-direction:column}
+.teach.on{display:flex}
+.pair{display:flex;gap:2.5vw;align-items:stretch;justify-content:center;width:100%;flex:1;min-height:0}
+.kanaCard{background:var(--card);border-radius:28px;box-shadow:0 6px 0 #ecd3b8;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1vh 4vw;min-width:34%}
+.kanaCard .big{font-size:min(28vh,38vw);line-height:1;color:var(--main);font-weight:700}
+.morph{position:relative;display:grid;place-items:center}
+.morph .big{grid-area:1/1}
+.kanji{font-family:"PingFang TC","Noto Serif TC","Noto Sans TC","Microsoft JhengHei",serif;color:#7a5a44!important;font-weight:400!important}
+.morph.go .kanji{animation:kOut 2.2s ease-in forwards}
+.morph.go #bigKana{animation:kIn 2.2s ease-out forwards}
+.morph.done .kanji{opacity:0}
+@keyframes kOut{0%,25%{opacity:1;filter:blur(0);transform:none}70%{opacity:.25;filter:blur(4px);transform:scale(.92) rotate(-6deg)}100%{opacity:0;filter:blur(8px);transform:scale(.85) rotate(-10deg)}}
+@keyframes kIn{0%,35%{opacity:0;transform:scale(1.1) rotate(8deg);filter:blur(6px)}100%{opacity:1;transform:none;filter:blur(0)}}
+.src{font-size:clamp(14px,3.6vw,18px);color:#7a5a44;background:var(--soft);border-radius:999px;padding:1px 12px;margin-top:4px;opacity:0;transition:opacity .6s}
+.src.show{opacity:1}
+.kanaCard .lbl{font-size:clamp(14px,3.5vw,18px);color:#8a7363}
+.wordCard{background:var(--card);border-radius:28px;box-shadow:0 6px 0 #ecd3b8;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1vh 3vw;flex:1;max-width:560px;opacity:0;transform:translateY(30px) scale(.9);transition:all .6s cubic-bezier(.2,1.4,.4,1)}
+.wordCard.show{opacity:1;transform:none}
+.pic{font-size:min(16vh,22vw);line-height:1.1}
+.pic svg{width:min(16vh,22vw);height:min(16vh,22vw)}
+.picName{font-size:clamp(16px,4vw,22px);color:#6b5646;margin-top:-.2em}
+.word{font-size:min(9vh,11vw);letter-spacing:.06em;margin:.15em 0 .05em;white-space:nowrap}
+.word .t{color:var(--main);font-size:1.25em;display:inline-block;animation:bob 1.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.mean{font-size:clamp(17px,4.4vw,24px);text-align:center;line-height:1.4}
+.hint{background:#fffbe0;border:3px dashed #e8b84a;border-radius:20px;padding:1.2vh 4vw;font-size:clamp(18px,4.6vw,27px);text-align:center;line-height:1.5;max-width:900px;width:100%;opacity:0;transform:scale(.85);transition:all .5s cubic-bezier(.2,1.4,.4,1)}
+.hint.show{opacity:1;transform:none}
+.hint .k{color:var(--main);font-weight:700;font-size:1.3em}
+.hint .tag{display:inline-block;background:#e8b84a;color:#fff;border-radius:8px;padding:0 .4em;font-size:.75em;margin-right:.4em;vertical-align:middle}
+.pop{animation:pop .7s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{0%{transform:scale(.2) rotate(-12deg);opacity:0}100%{transform:none;opacity:1}}
+
+/* 一行複習 / 全部複習 */
+.review{display:none;flex-direction:column;align-items:center;justify-content:center;gap:2vh;width:100%;flex:1;min-height:0}
+.review.on{display:flex}
+.review h2{margin:0;font-size:clamp(20px,5vw,30px);color:var(--blue)}
+.tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:2vw;width:100%;max-width:980px}
+.tile{background:#fff;border-radius:20px;box-shadow:0 5px 0 #ecd3b8;display:flex;flex-direction:column;align-items:center;padding:1vh 2vw;transition:all .35s;min-width:16%}
+.tile .k{font-size:min(15vh,15vw);line-height:1.1;color:var(--ink)}
+.tile .w{font-size:clamp(12px,3vw,16px);color:#8a7363}
+.tile.lit{background:var(--main);transform:scale(1.12)}
+.tile.lit .k,.tile.lit .w{color:#fff}
+.tiles.all .tile{min-width:17%;padding:.4vh 1vw;border-radius:14px}
+.tiles.all .tile .k{font-size:min(8.5vh,9vw)}
+.tiles.all .tile .w{display:none}
+.tiles.all{gap:1.2vw 1.6vw}
+
+/* 開場、完成 */
+.msg{display:none;flex-direction:column;align-items:center;justify-content:center;gap:2vh;text-align:center;flex:1}
+.msg.on{display:flex}
+.msg .h{font-size:clamp(26px,7vw,46px);color:var(--main);font-weight:700}
+.msg .s{font-size:clamp(17px,4.4vw,24px);line-height:1.6;max-width:700px}
+.msg .row{font-size:min(14vh,14vw);letter-spacing:.15em;color:var(--main2)}
+.msg button{background:var(--main);color:#fff;font-size:clamp(20px,5vw,28px);font-weight:700;padding:.5em 1.4em;border-radius:999px;box-shadow:0 5px 0 #a83b38;margin:4px}
+.msg button.b2{background:#fff;color:var(--main);border:3px solid var(--main);box-shadow:none}
+.conf{position:fixed;top:-40px;font-size:28px;pointer-events:none;animation:fall linear forwards;z-index:9}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+
+.pausedBadge{position:absolute;top:8px;left:50%;transform:translateX(-50%);background:#555;color:#fff;border-radius:999px;padding:4px 16px;font-size:16px;display:none}
+.paused .pausedBadge{display:block}
+
+@media (orientation:portrait){
+  .pair{flex-direction:column;align-items:center}
+  .kanaCard{min-width:0;width:100%;max-width:560px;flex:0 0 auto;padding:.5vh 4vw}
+  .kanaCard .big{font-size:min(17vh,40vw)}
+  .wordCard{width:100%;flex:1 1 auto}
+  .pic{font-size:min(11vh,22vw)}
+  .pic svg{width:min(11vh,22vw);height:min(11vh,22vw)}
+  .word{font-size:min(6.5vh,11vw)}
+  .tile{min-width:17%;padding:1vh 1vw}
+  .tile .k{font-size:min(11vh,13vw)}
+  .tile .w{font-size:11px}
+  .tiles{gap:1.5vw}
+  .tiles.all .tile{min-width:17%}
+}
+</style>
+</head>
+<body>
+
+<!-- 首頁 -->
+<section id="home" class="screen on">
+  <div class="deco jp">あかさたな</div>
+  <h1>平假名名師教室</h1>
+  <p class="sub">第一部分：あ行～な行（25個字）</p>
+  <button id="startBtn">從頭開始</button>
+  <div class="rowPick" id="rowPick"><p>或是從某一行開始：</p></div>
+  <p class="guide">每個平假名都從一個漢字變來，<br>也配一個台灣常見的日文字，會自動往下播放，不用按下一步。<br>如果聽不到聲音，請確認手機沒有靜音。</p>
+</section>
+
+<!-- 教室 -->
+<section id="room" class="screen">
+  <div class="top">
+    <button id="homeBtn">回首頁</button>
+    <button id="pauseBtn">暫停</button>
+    <button id="resumeBtn" disabled>繼續</button>
+    <span class="gap"></span>
+    <button id="slowBtn">唸慢一點</button>
+    <span class="spd" id="spdLbl">正常</span>
+    <button id="fastBtn">唸快一點</button>
+  </div>
+  <div class="rows" id="rowChips"></div>
+  <div class="stage" id="stage">
+    <div class="pausedBadge">已暫停，按「繼續」接著上</div>
+
+    <div class="msg" id="msgBox"></div>
+
+    <div class="teach" id="teach">
+      <div class="pair">
+        <div class="kanaCard"><div class="morph"><div class="big kanji" id="bigKanji">安</div><div class="big jp" id="bigKana">あ</div></div><div class="lbl" id="kanaLbl">平假名</div><div class="src" id="src"></div></div>
+        <div class="wordCard" id="wordCard">
+          <div class="pic" id="pic"></div>
+          <div class="picName" id="picName"></div>
+          <div class="word jp" id="word"></div>
+          <div class="mean" id="mean"></div>
+        </div>
+      </div>
+      <div class="hint" id="hint"></div>
+    </div>
+
+    <div class="review" id="review">
+      <h2 id="revTitle"></h2>
+      <div class="tiles jp" id="tiles"></div>
+    </div>
+  </div>
+</section>
+
+<script>
+/* ======================= 教材資料（DATA-START） ======================= */
+// say：真正要唸的日文（可以用漢字讓音調更準，畫面不顯示）
+// mean：中文意思（中文男聲唸，也顯示在畫面上）
+// hint：記憶提示，[語言, 文字]，ja＝日文女聲、zh＝中文男聲
+var PART = { id:'hiragana-1', title:'第一部分：あ行～な行', rows:[
+ { name:'あ行', items:[
+  {k:'あ', o:'安', sim:true, w:'ありがとう', t:0, say:'ありがとう', pic:'🙏', pn:'謝謝', mean:'意思是：謝謝。',
+   hint:[['zh','謝謝，日文第一個字就是'],['ja','あ']]},
+  {k:'い', o:'以', sim:true, w:'いただきます', t:0, say:'いただきます', pic:'🍚', pn:'吃飯', mean:'意思是：我開動了。日劇吃飯前都會說。',
+   hint:[['zh','我開動了，日文第一個字就是'],['ja','い'],['zh','它的樣子，像兩根筷子。']]},
+  {k:'う', o:'宇', sim:true, w:'うどん', t:0, say:'うどん', pic:'🍜', pn:'烏龍麵', mean:'意思是：烏龍麵。',
+   hint:[['zh','烏龍麵的「烏」，就是'],['ja','う']]},
+  {k:'え', o:'衣', w:'えび', t:0, say:'海老', pic:'🦐', pn:'蝦子', mean:'意思是：蝦子。炸蝦就叫做えびフライ。', meanSay:[['zh','意思是：蝦子。炸蝦，日文叫做'],['ja','えびフライ']],
+   hint:[['zh','蝦子，日文第一個字就是'],['ja','え']]},
+  {k:'お', o:'於', w:'おいしい', t:0, say:'おいしい', pic:'😋', pn:'好吃', mean:'意思是：好吃。',
+   hint:[['zh','吃到好吃的東西，會「喔～」一聲，就是'],['ja','お']]}
+ ]},
+ { name:'か行', items:[
+  {k:'か', o:'加', w:'かわいい', t:0, say:'かわいい', pic:'🥰', pn:'可愛', mean:'意思是：可愛，就是大家常說的卡哇伊。',
+   hint:[['zh','卡哇伊的「卡」，就是'],['ja','か']]},
+  {k:'き', o:'幾', w:'きもち', t:0, say:'気持ち', pic:'😊', pn:'心情', mean:'意思是：心情。台語的「奇摩子」，就是從這裡來的。',
+   hint:[['zh','奇摩子的「奇」，就是'],['ja','き']]},
+  {k:'く', o:'久', w:'くま', t:0, say:'熊', pic:'🐻', pn:'熊', mean:'意思是：熊。熊本熊的熊，就是這個字。',
+   hint:[['zh','熊，日文第一個字就是'],['ja','く'],['zh','它的樣子，像張開的嘴巴。']]},
+  {k:'け', o:'計', w:'けんだま', t:0, say:'けん玉', pic:'svg:kendama', pn:'劍玉', mean:'意思是：劍玉，一種日本的童玩。',
+   hint:[['zh','劍玉，日文第一個字就是'],['ja','け']]},
+  {k:'こ', o:'己', w:'こんにちは', t:0, say:'こんにちは', pic:'👋', pn:'你好', mean:'意思是：你好。',
+   hint:[['zh','你好，日文第一個字就是'],['ja','こ'],['zh','它的樣子，是上下兩橫。']]}
+ ]},
+ { name:'さ行', items:[
+  {k:'さ', o:'左', w:'さしみ', t:0, say:'刺身', pic:'🐟', pn:'生魚片', mean:'意思是：生魚片，台灣叫做沙西米。',
+   hint:[['zh','沙西米的「沙」，就是'],['ja','さ']]},
+  {k:'し', o:'之', sim:true, w:'しんかんせん', t:0, say:'新幹線', pic:'🚄', pn:'新幹線', mean:'意思是：新幹線，日本的高速鐵路。',
+   hint:[['zh','新幹線，日文第一個字就是'],['ja','し'],['zh','它的樣子，像一條彎彎的鐵軌。']]},
+  {k:'す', o:'寸', w:'すし', t:0, say:'寿司', pic:'🍣', pn:'壽司', mean:'意思是：壽司。',
+   hint:[['zh','壽司，日文第一個字就是'],['ja','す']]},
+  {k:'せ', o:'世', sim:true, w:'せんべい', t:0, say:'煎餅', pic:'🍘', pn:'仙貝', mean:'意思是：仙貝。',
+   hint:[['zh','仙貝的「仙」，就是'],['ja','せ']]},
+  {k:'そ', o:'曾', os:'層', w:'そば', t:0, say:'蕎麦', pic:'🥢', pn:'蕎麥麵', mean:'意思是：蕎麥麵。',
+   hint:[['zh','蕎麥麵，日文第一個字就是'],['ja','そ']]}
+ ]},
+ { name:'た行', items:[
+  {k:'た', o:'太', sim:true, w:'たこやき', t:0, say:'たこ焼き', pic:'🐙', pn:'章魚燒', mean:'意思是：章魚燒。',
+   hint:[['zh','章魚燒，日文第一個字就是'],['ja','た']]},
+  {k:'ち', o:'知', sim:true, w:'ちくわ', t:0, say:'竹輪', pic:'🍢', pn:'竹輪', mean:'意思是：竹輪。',
+   hint:[['zh','竹輪，日文第一個字就是'],['ja','ち']]},
+  {k:'つ', o:'川', w:'つけめん', t:0, say:'つけ麺', pic:'🥣', pn:'沾麵', mean:'意思是：沾麵，麵和湯分開，沾著吃。',
+   hint:[['zh','沾麵，日文第一個字就是'],['ja','つ']]},
+  {k:'て', o:'天', sim:true, w:'てんぷら', t:0, say:'天ぷら', pic:'🍤', pn:'天婦羅', mean:'意思是：天婦羅。台灣的「甜不辣」，就是從這裡來的。',
+   hint:[['zh','甜不辣的「甜」，就是'],['ja','て']]},
+  {k:'と', o:'止', w:'とんかつ', t:0, say:'とんかつ', pic:'🐷', pn:'炸豬排', mean:'意思是：炸豬排。',
+   hint:[['zh','炸豬排，日文第一個字就是'],['ja','と']]}
+ ]},
+ { name:'な行', items:[
+  {k:'な', o:'奈', sim:true, w:'なっとう', t:0, say:'納豆', pic:'🫘', pn:'納豆', mean:'意思是：納豆。',
+   hint:[['zh','納豆的「納」，就是'],['ja','な']]},
+  {k:'に', o:'仁', w:'にんじゃ', t:0, say:'忍者', pic:'🥷', pn:'忍者', mean:'意思是：忍者。',
+   hint:[['zh','忍者，日文第一個字就是'],['ja','に']]},
+  {k:'ぬ', o:'奴', sim:true, w:'いぬ', t:1, say:'犬', pic:'🐕', pn:'狗', mean:'意思是：狗。這次要學的字，在第二個。',
+   hint:[['zh','狗，日文第二個字就是'],['ja','ぬ']]},
+  {k:'ね', o:'祢', osilent:true, sim:true, w:'ねこ', t:0, say:'猫', pic:'🐱', pn:'貓', mean:'意思是：貓。招財貓的貓，就是這個字。',
+   hint:[['zh','貓，日文第一個字就是'],['ja','ね']]},
+  {k:'の', o:'乃', sim:true, w:'○○の店', t:2, say:'の', pic:'🏪', pn:'店', mean:'意思是：「的」。台灣招牌常寫「什麼什麼の店」。',
+   hint:[['zh','招牌上常看到它，意思就是「的」。']]}
+ ]}
+]};
+var ORD = ['第一','第二','第三','第四','第五','第六'];
+
+// 把教材變成一步一步的播放流程
+function buildSteps(P){
+  var S = [], all = [];
+  S.push({v:{type:'intro'}, say:[['zh','歡迎來到平假名名師教室。每個平假名，都是從一個漢字變來的，也都配一個台灣常見的日文字，幫你記住它。']], gap:600, row:0});
+  P.rows.forEach(function(r, ri){
+    S.push({v:{type:'rowIntro', ri:ri}, say:[['zh','接下來，學'+ORD[ri]+'行。']], gap:500, row:ri, rowStart:true});
+    r.items.forEach(function(it, ii){
+      all.push(it);
+      var oSay = it.osilent ? [['zh','上面這個漢字，慢慢變成了']] : [['zh',(it.os||it.o)+'這個字，慢慢變成了']];
+      oSay.push(['ja',it.k]);
+      if(it.sim) oSay.push(['zh','念起來也很像。']);
+      S.push({v:{type:'kana', ri:ri, ii:ii, ph:0}, say:oSay, gap:700, row:ri});
+      S.push({v:{type:'kana', ri:ri, ii:ii, ph:1}, say:[['ja',it.say]].concat(it.meanSay || [['zh',it.mean]]), gap:500, row:ri});
+      S.push({v:{type:'kana', ri:ri, ii:ii, ph:2}, say:it.hint, gap:1200, row:ri});
+    });
+    S.push({v:{type:'review', ri:ri, lit:-1}, say:[['zh','我們把這一行，一起念一次。']], gap:300, row:ri});
+    r.items.forEach(function(it, ii){
+      S.push({v:{type:'review', ri:ri, lit:ii}, say:[['ja',it.k]], gap:450, row:ri});
+    });
+  });
+  S.push({v:{type:'all', lit:-1}, say:[['zh','第一部分學完了！最後，把二十五個字，全部念一次。']], gap:300, row:P.rows.length-1});
+  all.forEach(function(it, j){
+    S.push({v:{type:'all', lit:j}, say:[['ja',it.k]], gap:300, row:P.rows.length-1});
+  });
+  S.push({v:{type:'done'}, say:[['zh','太棒了！第一部分完成了。']], gap:0, row:P.rows.length-1});
+  return S;
+}
+/* ======================= DATA-END ======================= */
+
+var STEPS = buildSteps(PART);
+var $ = function(id){ return document.getElementById(id); };
+
+/* ======================= 語音 ======================= */
+// 先找 Google 錄好的 mp3（audio-japanese），找不到就改用手機／電腦的聲音
+var AUD = {
+  dir:'https://cishieh04-star.github.io/audio-japanese/audio/' + PART.id + '/',
+  man:{}, bad:{}, el:null,
+  key:function(s){ var x=0x811c9dc5; for(var i=0;i<s.length;i++){ x^=s.charCodeAt(i); x=Math.imul(x,0x01000193)>>>0; } return ('0000000'+x.toString(16)).slice(-8); },
+  load:function(){ try{ fetch(AUD.dir+'manifest.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){ if(j&&j.keys) j.keys.forEach(function(k){AUD.man[k]=1}); }).catch(function(){}); }catch(e){} }
+};
+AUD.load();
+
+var SPEEDS = [0.7, 0.85, 1, 1.15, 1.3], SPNAME = ['很慢','慢','正常','快','很快'];
+var spIdx = 2;
+try{ var sv = parseInt(localStorage.getItem('hira-speed')); if(sv>=0 && sv<SPEEDS.length) spIdx = sv; }catch(e){}
+
+var voices = [];
+function loadVoices(){ try{ voices = speechSynthesis.getVoices() || []; }catch(e){ voices = []; } }
+if('speechSynthesis' in window){ loadVoices(); try{ speechSynthesis.onvoiceschanged = loadVoices; }catch(e){} }
+function pickVoice(lang){
+  var want = lang==='ja' ? /^ja/i : /^(zh[-_]TW|cmn[-_]Hant|zh[-_]Hant)/i;
+  var list = voices.filter(function(v){ return want.test(v.lang); });
+  if(!list.length && lang==='zh') list = voices.filter(function(v){ return /^zh/i.test(v.lang); });
+  if(lang==='zh'){ // 中文盡量用男聲
+    var m = list.filter(function(v){ return /male|男|Han|Zhiwei|Yunjhe|Yun/i.test(v.name) && !/female/i.test(v.name); });
+    if(m.length) return m[0];
+  }
+  return list[0] || null;
+}
+
+var playGen = 0;
+function stopSound(){
+  playGen++;
+  try{ if(AUD.el){ AUD.el.onended=AUD.el.onerror=null; AUD.el.pause(); } }catch(e){}
+  try{ if('speechSynthesis' in window) speechSynthesis.cancel(); }catch(e){}
+}
+function deviceSay(lang, text, done){
+  if(!('speechSynthesis' in window)){ setTimeout(done, 600 + text.length*250); return; }
+  var g = playGen, fin = false;
+  var end = function(){ if(fin) return; fin = true; clearTimeout(tm); if(g===playGen) done(); };
+  var u = new SpeechSynthesisUtterance(text);
+  u.lang = lang==='ja' ? 'ja-JP' : 'zh-TW';
+  var v = pickVoice(lang); if(v) u.voice = v;
+  u.rate = (lang==='ja' ? 0.8 : 0.95) * SPEEDS[spIdx];
+  u.onend = end; u.onerror = end;
+  var tm = setTimeout(end, (1500 + text.length*(lang==='ja'?420:330)) / SPEEDS[spIdx] + 2500);
+  try{ speechSynthesis.speak(u); }catch(e){ end(); }
+}
+function saySeg(seg, done){
+  var lang = seg[0], text = seg[1], line = lang + '|' + text, k = AUD.key(line);
+  if(!AUD.man[k] || AUD.bad[k]) return deviceSay(lang, text, done);
+  var g = playGen, fin = false;
+  if(!AUD.el) AUD.el = new Audio();
+  var a = AUD.el;
+  var end = function(){ if(fin) return; fin = true; clearTimeout(tw); if(g===playGen) done(); };
+  var fall = function(){ if(fin) return; fin = true; clearTimeout(tw); AUD.bad[k]=1; if(g===playGen) deviceSay(lang, text, done); };
+  a.onended = end; a.onerror = fall;
+  a.src = AUD.dir + k + '.mp3';
+  try{ a.defaultPlaybackRate = SPEEDS[spIdx]; }catch(e){}
+  a.playbackRate = SPEEDS[spIdx];
+  var tw = setTimeout(function(){ if(a.paused) fall(); }, 6000);
+  var p = a.play(); if(p && p.catch) p.catch(fall);
+}
+function unlockAudio(){
+  try{ if(!AUD.el) AUD.el = new Audio(); }catch(e){}
+  try{ if('speechSynthesis' in window){ var u = new SpeechSynthesisUtterance(' '); u.volume = 0; speechSynthesis.speak(u); } }catch(e){}
+}
+
+/* ======================= 播放流程 ======================= */
+var cur = 0, seg = 0, paused = false, running = false, waitT = null, waiting = false;
+
+function runStep(){
+  if(cur >= STEPS.length){ running = false; return; }
+  var st = STEPS[cur];
+  if(seg === 0) render(st);
+  running = true;
+  var g = playGen;
+  var next = function(){
+    if(g !== playGen || paused) return;
+    seg++;
+    if(seg < st.say.length) return saySeg(st.say[seg], next);
+    seg = 0;
+    clearTimeout(waitT);
+    waiting = true;
+    waitT = setTimeout(function(){
+      if(g !== playGen || paused) return;
+      waiting = false;
+      cur++;
+      if(cur < STEPS.length) runStep(); else running = false;
+    }, st.gap / SPEEDS[spIdx]);
+  };
+  if(seg < st.say.length) saySeg(st.say[seg], next); else { seg = st.say.length - 1; next(); }
+}
+function goTo(i){
+  stopSound(); clearTimeout(waitT);
+  paused = false; setPausedUI();
+  cur = i; seg = 0; waiting = false;
+  runStep();
+}
+function setPausedUI(){
+  $('pauseBtn').disabled = paused;
+  $('resumeBtn').disabled = !paused;
+  $('resumeBtn').classList.toggle('hot', paused);
+  $('stage').classList.toggle('paused', paused);
+}
+$('pauseBtn').onclick = function(){ if(paused) return; paused = true; stopSound(); clearTimeout(waitT); setPausedUI(); };
+$('resumeBtn').onclick = function(){ if(!paused) return; paused = false; setPausedUI(); if(waiting){ waiting = false; seg = 0; cur++; } runStep(); };
+function setSpeed(d){
+  spIdx = Math.max(0, Math.min(SPEEDS.length-1, spIdx + d));
+  try{ localStorage.setItem('hira-speed', spIdx); }catch(e){}
+  $('spdLbl').textContent = SPNAME[spIdx];
+  $('slowBtn').disabled = spIdx === 0; $('fastBtn').disabled = spIdx === SPEEDS.length-1;
+  try{ if(AUD.el && !AUD.el.paused){ AUD.el.playbackRate = SPEEDS[spIdx]; } }catch(e){}
+}
+$('slowBtn').onclick = function(){ setSpeed(-1); };
+$('fastBtn').onclick = function(){ setSpeed(1); };
+setSpeed(0);
+
+/* ======================= 畫面 ======================= */
+var KENDAMA = '<svg viewBox="0 0 100 100" aria-label="劍玉"><rect x="46" y="38" width="8" height="58" rx="4" fill="#c98a4b"/><path d="M22 52 h56 a6 6 0 0 1 0 12 h-56 a6 6 0 0 1 0-12z" fill="#e0a868"/><path d="M38 40 h24 l-3 10 h-18z" fill="#e0a868"/><circle cx="50" cy="22" r="17" fill="#d9534f"/><circle cx="44" cy="16" r="5" fill="#fff" opacity=".5"/><path d="M50 39 q12 10 4 30" stroke="#777" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/></svg>';
+
+function showOnly(id){ ['msgBox','teach','review'].forEach(function(x){ $(x).classList.toggle('on', x===id); }); }
+function markRow(ri){ var bs = $('rowChips').children; for(var i=0;i<bs.length;i++) bs[i].classList.toggle('cur', i===ri); }
+function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+function hintHTML(h){
+  return '<span class="tag">記憶提示</span>' + h.map(function(s){ return s[0]==='ja' ? '<span class="k jp">'+esc(s[1])+'</span>' : esc(s[1]); }).join('');
+}
+var lastKana = '';
+function render(st){
+  var v = st.v;
+  markRow(st.row);
+  if(v.type === 'intro'){
+    showOnly('msgBox');
+    $('msgBox').innerHTML = '<div class="h">平假名名師教室</div><div class="row jp">あいうえお</div><div class="s">每個平假名，都是從一個漢字變來的，<br>也都配一個台灣常見的日文字，幫你記住它。</div>';
+  } else if(v.type === 'rowIntro'){
+    var r = PART.rows[v.ri];
+    showOnly('msgBox');
+    $('msgBox').innerHTML = '<div class="h">接下來，學'+ORD[v.ri]+'行</div><div class="row jp pop">'+r.items.map(function(x){return x.k}).join('')+'</div>';
+  } else if(v.type === 'kana'){
+    var it = PART.rows[v.ri].items[v.ii];
+    showOnly('teach');
+    var mo = document.querySelector('.morph');
+    if(v.ph === 0){
+      $('bigKana').textContent = it.k; $('bigKanji').textContent = it.o;
+      mo.classList.remove('go','done'); void mo.offsetWidth; mo.classList.add('go');
+      clearTimeout(window.__srcT); $('src').classList.remove('show');
+      window.__srcT = setTimeout(function(){ $('src').classList.add('show'); }, 2000);
+    } else if(lastKana !== it.k){
+      $('bigKana').textContent = it.k; $('bigKanji').textContent = it.o;
+      mo.classList.remove('go'); mo.classList.add('done'); $('src').classList.add('show');
+    }
+    $('src').textContent = '從「' + it.o + '」變來';
+    if(lastKana !== it.k || v.ph === 0){
+      $('pic').innerHTML = it.pic.indexOf('svg:')===0 ? KENDAMA : it.pic;
+      $('picName').textContent = it.pn;
+      var ch = Array.from(it.w);
+      $('word').innerHTML = ch.map(function(c,i){ return i===it.t ? '<span class="t">'+esc(c)+'</span>' : esc(c); }).join('');
+      $('mean').textContent = it.mean;
+      $('hint').innerHTML = hintHTML(it.hint);
+      lastKana = it.k;
+    }
+    $('kanaLbl').textContent = PART.rows[v.ri].name + '　第 ' + (v.ii+1) + ' 個';
+    $('wordCard').classList.toggle('show', v.ph >= 1);
+    $('hint').classList.toggle('show', v.ph >= 2);
+  } else if(v.type === 'review' || v.type === 'all'){
+    showOnly('review');
+    var items = v.type==='review' ? PART.rows[v.ri].items : [].concat.apply([], PART.rows.map(function(r){return r.items}));
+    $('revTitle').textContent = v.type==='review' ? '一起念：' + PART.rows[v.ri].name : '全部念一次（25個字）';
+    var tiles = $('tiles');
+    tiles.classList.toggle('all', v.type==='all');
+    var sig = v.type + (v.ri===undefined?'':v.ri);
+    if(tiles.dataset.sig !== sig){
+      tiles.innerHTML = items.map(function(x){ return '<div class="tile"><div class="k">'+x.k+'</div><div class="w">'+esc(x.w)+'</div></div>'; }).join('');
+      tiles.dataset.sig = sig;
+    }
+    var ts = tiles.children; for(var i=0;i<ts.length;i++) ts[i].classList.toggle('lit', i===v.lit);
+  } else if(v.type === 'done'){
+    showOnly('msgBox');
+    $('msgBox').innerHTML = '<div class="h">🎉 第一部分完成了！</div><div class="row jp">あかさたな</div><div class="s">你已經學會25個平假名。<br>想再複習，可以從某一行重新開始。</div><div><button onclick="goTo(0)">再看一次</button><button class="b2" onclick="goHome()">回首頁</button></div>';
+    confetti();
+  }
+}
+function confetti(){
+  var em = ['🎉','⭐','🌸','🎊','✨'];
+  for(var i=0;i<36;i++){ (function(i){ setTimeout(function(){
+    var d = document.createElement('div'); d.className='conf'; d.textContent = em[i%em.length];
+    d.style.left = (Math.random()*96)+'vw'; d.style.animationDuration = (2.6+Math.random()*2)+'s';
+    document.body.appendChild(d); setTimeout(function(){ d.remove(); }, 5200);
+  }, i*70); })(i); }
+}
+
+/* ======================= 首頁、跳行 ======================= */
+var rowStartIdx = [];
+STEPS.forEach(function(s,i){ if(s.rowStart) rowStartIdx.push(i); });
+PART.rows.forEach(function(r, ri){
+  var b = document.createElement('button');
+  b.innerHTML = '從 <b class="jp">'+r.name+'</b> 開始';
+  b.onclick = function(){ enterRoom(rowStartIdx[ri]); };
+  $('rowPick').appendChild(b);
+  var c = document.createElement('button');
+  c.className = 'jp'; c.textContent = r.name;
+  c.onclick = function(){ goTo(rowStartIdx[ri]); };
+  $('rowChips').appendChild(c);
+});
+function enterRoom(i){
+  unlockAudio();
+  $('home').classList.remove('on'); $('room').classList.add('on');
+  setTimeout(function(){ goTo(i); }, 150);
+}
+function goHome(){
+  stopSound(); clearTimeout(waitT); paused = false; setPausedUI();
+  $('room').classList.remove('on'); $('home').classList.add('on');
+}
+$('startBtn').onclick = function(){ enterRoom(0); };
+$('homeBtn').onclick = goHome;
+</script>
+</body>
+</html>
