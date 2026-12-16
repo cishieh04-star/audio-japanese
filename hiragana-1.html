@@ -156,7 +156,7 @@ button{font-family:inherit;cursor:pointer;border:none}
 <section id="home" class="screen on">
   <div class="deco jp">あかさたな</div>
   <h1>平假名名師教室</h1>
-  <p class="sub">第一部分：あ行～な行（25個字）＋濁音＋拆字</p>
+  <p class="sub">第一部分：あ行～な行（25個字）＋濁音</p>
   <button id="startBtn">從頭開始</button>
   <div class="rowPick" id="rowPick"><p>或是從某一行開始：</p></div>
   <p class="guide">每個平假名都從一個漢字變來，<br>也配一個台灣常見的日文字，會自動往下播放，不用按下一步。<br>如果聽不到聲音，請確認手機沒有靜音。</p>
@@ -314,7 +314,7 @@ function buildSteps(P){
     });
   });
   // ---- 濁音小教室 ----
-  var DR = P.rows.length, SR = P.rows.length + 1;
+  var DR = P.rows.length;
   S.push({v:{type:'dakuIntro', ph:0}, say:[['zh','接下來是濁音小教室。']], gap:400, row:DR, rowStart:true});
   S.push({v:{type:'dakuIntro', ph:1}, say:[['zh','在字的右上角，加兩點，聲音就會變重，這叫做濁音。'],['ja','か'],['pause',600],['ja','が']], gap:800, row:DR});
   DAKU.forEach(function(d, di){
@@ -323,15 +323,6 @@ function buildSteps(P){
       S.push({v:{type:'daku', di:di, lit:j}, say:[['ja',c]], gap:450, row:DR});
     });
     S.push({v:{type:'daku', di:di, lit:-1, ex:true}, say:[['zh','你聽，'],['ja',d.exSay],['pause',300],['zh','裡面就有'],['ja',Array.from(d.ex)[d.exT]]], gap:1000, row:DR});
-  });
-  // ---- 拆字小教室 ----
-  S.push({v:{type:'splitIntro'}, say:[['zh','最後是拆字小教室。用大家熟悉的品牌，拆開來記。這些品牌平常寫成片假名或英文，這裡是借它們的漢字來記。']], gap:600, row:SR, rowStart:true});
-  SPLIT.forEach(function(x, xi){
-    S.push({v:{type:'split', xi:xi, ph:0}, say:[['ja',x.say],['pause',700],['ja',x.say],['pause',700],['ja',x.say]], gap:500, row:SR});
-    var sy = [];
-    x.parts.forEach(function(pt, pi){ sy.push(['ja',pt[0]]); sy.push(['zh',(x.partSay && x.partSay[pi]) || ('是'+pt[1]+'，')]); });
-    sy.push(['zh',x.end]);
-    S.push({v:{type:'split', xi:xi, ph:1}, say:sy, gap:1300, row:SR});
   });
   S.push({v:{type:'all', lit:-1}, say:[['zh','第一部分學完了！最後，把二十五個字，全部念一次。']], gap:300, row:-1});
   all.forEach(function(it, j){
@@ -574,7 +565,7 @@ function confetti(){
 /* ======================= 首頁、跳行 ======================= */
 var rowStartIdx = [];
 STEPS.forEach(function(s,i){ if(s.rowStart) rowStartIdx.push(i); });
-PART.rows.map(function(r){ return r.name; }).concat(['濁音','拆字']).forEach(function(nm, ri){
+PART.rows.map(function(r){ return r.name; }).concat(['濁音']).forEach(function(nm, ri){
   var r = {name:nm};
   var b = document.createElement('button');
   b.innerHTML = '從 <b class="jp">'+r.name+'</b> 開始';
