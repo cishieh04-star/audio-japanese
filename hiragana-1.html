@@ -251,7 +251,7 @@ function buildSteps(P){
       oSay.push(['ja',it.k]);
       if(it.sim) oSay.push(['zh','念起來也很像。']);
       S.push({v:{type:'kana', ri:ri, ii:ii, ph:0}, say:oSay, gap:700, row:ri});
-      S.push({v:{type:'kana', ri:ri, ii:ii, ph:1}, say:[['ja',it.say]].concat(it.meanSay || [['zh',it.mean]]), gap:500, row:ri});
+      S.push({v:{type:'kana', ri:ri, ii:ii, ph:1}, say:[['ja',it.say],['pause',700],['ja',it.say],['pause',700],['ja',it.say],['pause',400]].concat(it.meanSay || [['zh',it.mean]]), gap:500, row:ri});
       S.push({v:{type:'kana', ri:ri, ii:ii, ph:2}, say:it.hint, gap:1200, row:ri});
     });
     S.push({v:{type:'review', ri:ri, lit:-1}, say:[['zh','我們把這一行，一起念一次。']], gap:300, row:ri});
@@ -318,6 +318,7 @@ function deviceSay(lang, text, done){
   try{ speechSynthesis.speak(u); }catch(e){ end(); }
 }
 function saySeg(seg, done){
+  if(seg[0] === 'pause'){ var gp = playGen; setTimeout(function(){ if(gp===playGen) done(); }, seg[1] / SPEEDS[spIdx]); return; }
   var lang = seg[0], text = seg[1], line = lang + '|' + text, k = AUD.key(line);
   if(!AUD.man[k] || AUD.bad[k]) return deviceSay(lang, text, done);
   var g = playGen, fin = false;
