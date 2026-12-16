@@ -554,5 +554,85 @@
  "hiragana-1/0c3b041b": {
   "hash": "ff9c11958967",
   "text": "zh|第一部分學完了！最後，把二十五個字，全部念一次。"
+ },
+ "voice-test/ca7e2302": {
+  "hash": "5bdcc35036af",
+  "text": "ja@ja-JP-Wavenet-A|こんにちは"
+ },
+ "voice-test/f35e45f1": {
+  "hash": "a9be3933c74b",
+  "text": "ja@ja-JP-Neural2-B|ありがとう"
+ },
+ "voice-test/5f5f8ed1": {
+  "hash": "b4037d664331",
+  "text": "ja@ja-JP-Wavenet-A|かわいい"
+ },
+ "voice-test/72ef8efa": {
+  "hash": "daba69046077",
+  "text": "ja@ja-JP-Wavenet-A|おいしい"
+ },
+ "voice-test/1cb4ce1c": {
+  "hash": "7baf3107a808",
+  "text": "ja@ja-JP-Wavenet-A|いただきます"
+ },
+ "voice-test/662578bf": {
+  "hash": "a8d288198442",
+  "text": "ja@ja-JP-Wavenet-A|ありがとう"
+ },
+ "voice-test/5b2a7abe": {
+  "hash": "927fc30cc919",
+  "text": "ja@ja-JP-Neural2-B|いただきます"
+ },
+ "voice-test/54c69590": {
+  "hash": "68d7ac8b96bc",
+  "text": "ja@ja-JP-Neural2-B|こんにちは"
+ },
+ "voice-test/55d5af3c": {
+  "hash": "2471e65f3e5f",
+  "text": "ja@ja-JP-Neural2-B|おいしい"
+ },
+ "voice-test/0b84937b": {
+  "hash": "fcecec62b0bb",
+  "text": "ja@ja-JP-Neural2-B|かわいい"
+ },
+ "voice-test/2fd4f889": {
+  "hash": "2339cbf6f8c4",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|いただきます"
+ },
+ "voice-test/110dc85c": {
+  "hash": "223b49e43675",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ありがとう"
+ },
+ "voice-test/876f6135": {
+  "hash": "6ccb1423ccee",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|こんにちは"
+ },
+ "voice-test/7ae74cdf": {
+  "hash": "3adaceafa41d",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|おいしい"
+ },
+ "voice-test/9be69e5c": {
+  "hash": "22015188e0a3",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|かわいい"
+ },
+ "voice-test/2256e723": {
+  "hash": "70575cdf095b",
+  "text": "ja@ja-JP-Chirp3-HD-Kore|ありがとう"
+ },
+ "voice-test/df95b675": {
+  "hash": "65f5fc8978e5",
+  "text": "ja@ja-JP-Chirp3-HD-Kore|かわいい"
+ },
+ "voice-test/91e9221e": {
+  "hash": "efda4bcc3040",
+  "text": "ja@ja-JP-Chirp3-HD-Kore|こんにちは"
+ },
+ "voice-test/c8631698": {
+  "hash": "175e7f6431b1",
+  "text": "ja@ja-JP-Chirp3-HD-Kore|いただきます"
+ },
+ "voice-test/ec19289e": {
+  "hash": "1e1aa2b0b53b",
+  "text": "ja@ja-JP-Chirp3-HD-Kore|おいしい"
  }
 }
