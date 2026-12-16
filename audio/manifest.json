@@ -3,10 +3,6 @@
   "hash": "af2ee7de1385",
   "text": "ja|ありがとう"
  },
- "hiragana-1/4ce39c8e": {
-  "hash": "8cf91e0ee8f0",
-  "text": "ja|あ"
- },
  "hiragana-1/e1d01e87": {
   "hash": "6d8ca66d4b50",
   "text": "zh|念起來也很像。"
@@ -26,10 +22,6 @@
  "hiragana-1/e0b2b5ab": {
   "hash": "0d5539fddcad",
   "text": "zh|謝謝，日文第一個字就是"
- },
- "hiragana-1/4ee39fb4": {
-  "hash": "fa2ff7402838",
-  "text": "ja|い"
  },
  "hiragana-1/c5eb01e0": {
   "hash": "00251cd17f6c",
@@ -55,10 +47,6 @@
   "hash": "a78c378dff2e",
   "text": "zh|宇這個字，慢慢變成了"
  },
- "hiragana-1/50e3a2da": {
-  "hash": "9b262eedc179",
-  "text": "ja|う"
- },
  "hiragana-1/e98c9aae": {
   "hash": "ada5728cac6b",
   "text": "ja|うどん"
@@ -74,10 +62,6 @@
  "hiragana-1/df60e308": {
   "hash": "23303b6cec3f",
   "text": "zh|烏龍麵的「烏」，就是"
- },
- "hiragana-1/42e38cd0": {
-  "hash": "004988be8ec0",
-  "text": "ja|え"
  },
  "hiragana-1/159eb554": {
   "hash": "0f61825d88c0",
@@ -98,10 +82,6 @@
  "hiragana-1/cf3e80a7": {
   "hash": "f2a6420ef304",
   "text": "zh|蝦子，日文第一個字就是"
- },
- "hiragana-1/44e38ff6": {
-  "hash": "36601fe81627",
-  "text": "ja|お"
  },
  "hiragana-1/8c6c84b7": {
   "hash": "665c5b8ae76c",
@@ -127,10 +107,6 @@
   "hash": "eff083e81021",
   "text": "zh|我們把這一行，一起念一次。"
  },
- "hiragana-1/45e39189": {
-  "hash": "5ff0d2e0a082",
-  "text": "ja|か"
- },
  "hiragana-1/7a90c503": {
   "hash": "4b444d487166",
   "text": "zh|接下來，學第二行。"
@@ -147,10 +123,6 @@
   "hash": "6ecbba161b8c",
   "text": "zh|卡哇伊的「卡」，就是"
  },
- "hiragana-1/47e394af": {
-  "hash": "f06ee49b45dd",
-  "text": "ja|き"
- },
  "hiragana-1/d4a06fcf": {
   "hash": "9bef2ad20b60",
   "text": "ja|気持ち"
@@ -162,10 +134,6 @@
  "hiragana-1/30ff0831": {
   "hash": "0343396dd061",
   "text": "zh|奇摩子的「奇」，就是"
- },
- "hiragana-1/49e397d5": {
-  "hash": "b658183fec15",
-  "text": "ja|く"
  },
  "hiragana-1/d11cad59": {
   "hash": "7d9fa6449575",
@@ -195,17 +163,9 @@
   "hash": "3e83a1858f08",
   "text": "zh|熊，日文第一個字就是"
  },
- "hiragana-1/3be381cb": {
-  "hash": "459a5bd5bf47",
-  "text": "ja|け"
- },
  "hiragana-1/0d94a2df": {
   "hash": "dc7dd561c866",
   "text": "zh|劍玉，日文第一個字就是"
- },
- "hiragana-1/3de384f1": {
-  "hash": "41f925712634",
-  "text": "ja|こ"
  },
  "hiragana-1/1a47d197": {
   "hash": "daf6568093fc",
@@ -239,10 +199,6 @@
   "hash": "4482f3f362a7",
   "text": "zh|你好，日文第一個字就是"
  },
- "hiragana-1/3fe38817": {
-  "hash": "fb078295622f",
-  "text": "ja|さ"
- },
  "hiragana-1/4e5be12f": {
   "hash": "ed4aeb0ded38",
   "text": "zh|它的樣子，是上下兩橫。"
@@ -258,10 +214,6 @@
  "hiragana-1/e20e2633": {
   "hash": "5623de04fdfc",
   "text": "zh|意思是：生魚片，台灣叫做沙西米。"
- },
- "hiragana-1/41e38b3d": {
-  "hash": "a452b2f325fa",
-  "text": "ja|し"
  },
  "hiragana-1/fc4a1fa7": {
   "hash": "02ab0116491e",
@@ -283,10 +235,6 @@
   "hash": "82fe5d22025d",
   "text": "ja|寿司"
  },
- "hiragana-1/33e37533": {
-  "hash": "6cacce548d5f",
-  "text": "ja|す"
- },
  "hiragana-1/f648549c": {
   "hash": "d043b0b5f581",
   "text": "zh|寸這個字，慢慢變成了"
@@ -302,10 +250,6 @@
  "hiragana-1/99f7bce6": {
   "hash": "a1b937e7981a",
   "text": "zh|壽司，日文第一個字就是"
- },
- "hiragana-1/35e37859": {
-  "hash": "b20e4b197fa6",
-  "text": "ja|せ"
  },
  "hiragana-1/b86aacaa": {
   "hash": "84be069bc3a1",
@@ -331,10 +275,6 @@
   "hash": "8690863e431c",
   "text": "ja|蕎麦"
  },
- "hiragana-1/37e37b7f": {
-  "hash": "3ebb89d29142",
-  "text": "ja|そ"
- },
  "hiragana-1/b6288fca": {
   "hash": "ee9d1081978f",
   "text": "zh|意思是：蕎麥麵。"
@@ -350,10 +290,6 @@
  "hiragana-1/05223bf6": {
   "hash": "e0f17b88492c",
   "text": "zh|太這個字，慢慢變成了"
- },
- "hiragana-1/39e37ea5": {
-  "hash": "b0c8c10647f7",
-  "text": "ja|た"
  },
  "hiragana-1/e5f9e235": {
   "hash": "de6341888cb0",
@@ -371,10 +307,6 @@
   "hash": "25d8fca63cb2",
   "text": "ja|竹輪"
  },
- "hiragana-1/2be3689b": {
-  "hash": "329c08892892",
-  "text": "ja|ち"
- },
  "hiragana-1/1c802f81": {
   "hash": "f7666a1845e3",
   "text": "zh|知這個字，慢慢變成了"
@@ -387,10 +319,6 @@
   "hash": "5bf1be1d2410",
   "text": "zh|竹輪，日文第一個字就是"
  },
- "hiragana-1/2ee36d54": {
-  "hash": "c0bbc6311e5c",
-  "text": "ja|つ"
- },
  "hiragana-1/9553b329": {
   "hash": "fc035df79fcd",
   "text": "zh|川這個字，慢慢變成了"
@@ -398,10 +326,6 @@
  "hiragana-1/946b6eff": {
   "hash": "9f09672247ec",
   "text": "ja|つけ麺"
- },
- "hiragana-1/30e3707a": {
-  "hash": "f47034e69123",
-  "text": "ja|て"
  },
  "hiragana-1/071e4f3a": {
   "hash": "e207560e686c",
@@ -426,10 +350,6 @@
  "hiragana-1/06795db6": {
   "hash": "2b542b728816",
   "text": "ja|とんかつ"
- },
- "hiragana-1/22e35a70": {
-  "hash": "18458252cb1f",
-  "text": "ja|と"
  },
  "hiragana-1/55a2cc4c": {
   "hash": "7c8ebf67893e",
@@ -459,10 +379,6 @@
   "hash": "867b87833805",
   "text": "zh|炸豬排，日文第一個字就是"
  },
- "hiragana-1/24e35d96": {
-  "hash": "e40e21bdcbcb",
-  "text": "ja|な"
- },
  "hiragana-1/05b4481f": {
   "hash": "32d17660802b",
   "text": "zh|意思是：納豆。"
@@ -475,10 +391,6 @@
   "hash": "f7469ee0f938",
   "text": "ja|忍者"
  },
- "hiragana-1/25e35f29": {
-  "hash": "c222f3dddeae",
-  "text": "ja|に"
- },
  "hiragana-1/77e92f88": {
   "hash": "d6abb3dad8d6",
   "text": "zh|意思是：忍者。"
@@ -490,10 +402,6 @@
  "hiragana-1/f84818b3": {
   "hash": "0fba0fec39e9",
   "text": "zh|忍者，日文第一個字就是"
- },
- "hiragana-1/26e360bc": {
-  "hash": "c9c0de11783a",
-  "text": "ja|ぬ"
  },
  "hiragana-1/674a187c": {
   "hash": "58c14761ab20",
@@ -515,10 +423,6 @@
   "hash": "4c833d9852fd",
   "text": "ja|猫"
  },
- "hiragana-1/27e3624f": {
-  "hash": "1c0c3a8941f7",
-  "text": "ja|ね"
- },
  "hiragana-1/1644a94e": {
   "hash": "44e80e2dc349",
   "text": "zh|意思是：狗。這次要學的字，在第二個。"
@@ -530,10 +434,6 @@
  "hiragana-1/ec2824f4": {
   "hash": "67fc95202e3a",
   "text": "zh|貓，日文第一個字就是"
- },
- "hiragana-1/28e363e2": {
-  "hash": "317356d2e2ea",
-  "text": "ja|の"
  },
  "hiragana-1/22b732c3": {
   "hash": "7de9fde1f892",
@@ -643,33 +543,13 @@
   "hash": "526f994b8d00",
   "text": "zh|在字的右上角，加兩點，聲音就會變重，這叫做濁音。"
  },
- "hiragana-1/46e3931c": {
-  "hash": "423a37145d55",
-  "text": "ja|が"
- },
  "hiragana-1/ee96bb0e": {
   "hash": "62894e8d5c20",
   "text": "zh|第二行，加上兩點，就變成這一行。"
  },
- "hiragana-1/48e39642": {
-  "hash": "76435a6d6b37",
-  "text": "ja|ぎ"
- },
- "hiragana-1/3ae38038": {
-  "hash": "b09fc46ca246",
-  "text": "ja|ぐ"
- },
- "hiragana-1/3ce3835e": {
-  "hash": "964a944324d4",
-  "text": "ja|げ"
- },
  "hiragana-1/da351c9a": {
   "hash": "703d08b02a8d",
   "text": "zh|你聽，"
- },
- "hiragana-1/3ee38684": {
-  "hash": "e5287d94b0dd",
-  "text": "ja|ご"
  },
  "hiragana-1/c3db603c": {
   "hash": "abca7f6d67fd",
@@ -679,26 +559,6 @@
   "hash": "8246cb01c9a3",
   "text": "zh|第三行，加上兩點，就變成這一行。"
  },
- "hiragana-1/32e373a0": {
-  "hash": "5834264aba7e",
-  "text": "ja|じ"
- },
- "hiragana-1/40e389aa": {
-  "hash": "6f3e2402e5f9",
-  "text": "ja|ざ"
- },
- "hiragana-1/34e376c6": {
-  "hash": "b946d236f043",
-  "text": "ja|ず"
- },
- "hiragana-1/36e379ec": {
-  "hash": "5f85ba8bd1a9",
-  "text": "ja|ぜ"
- },
- "hiragana-1/38e37d12": {
-  "hash": "f38a90113694",
-  "text": "ja|ぞ"
- },
  "hiragana-1/a65f6a13": {
   "hash": "2cdc0649e876",
   "text": "zh|第四行，加上兩點，就變成這一行。"
@@ -707,504 +567,164 @@
   "hash": "ed29236486d8",
   "text": "ja|ありがとうございます"
  },
- "hiragana-1/2ae36708": {
-  "hash": "6411a39930d8",
-  "text": "ja|だ"
- },
- "hiragana-1/2fe36ee7": {
-  "hash": "03cbfe323dae",
-  "text": "ja|づ"
- },
- "hiragana-1/2ce36a2e": {
-  "hash": "b5588f25f5e0",
-  "text": "ja|ぢ"
- },
- "hiragana-1/31e3720d": {
-  "hash": "cb0616dc1263",
-  "text": "ja|で"
- },
- "hiragana-1/23e35c03": {
-  "hash": "bcc929fe444c",
-  "text": "ja|ど"
- },
- "voice-test2/1ee3cb98": {
-  "hash": "0dc87955987b",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|い。"
- },
- "voice-test2/397b7767": {
-  "hash": "741bc1fe9333",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「あ」"
- },
- "voice-test2/60aa2778": {
-  "hash": "56eeacd9bfc7",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|イ。"
- },
- "voice-test2/80cdaf4e": {
-  "hash": "719aff34f598",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ア。"
- },
- "voice-test2/1d57f5dd": {
-  "hash": "6f80fdd2d2ee",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「い」"
- },
- "voice-test2/3f07536e": {
-  "hash": "34cc80c245c0",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|あ。"
- },
- "voice-test2/56f86eac": {
-  "hash": "7145c6cc71b1",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|え。"
- },
- "voice-test2/18a538f2": {
-  "hash": "8583613a8009",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ウ。"
- },
- "voice-test2/98beca8c": {
-  "hash": "6e58c95810dd",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|エ。"
- },
- "voice-test2/d6dedd12": {
-  "hash": "64c44bb60c04",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|う。"
- },
- "voice-test2/b9853b43": {
-  "hash": "b84d629a2f2a",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「う」"
- },
- "voice-test2/9d61b9b9": {
-  "hash": "81a9a48dc217",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「え」"
- },
- "voice-test2/0e5c6026": {
-  "hash": "c0736d2444cb",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|お。"
- },
- "voice-test2/50ec3c06": {
-  "hash": "f330621bca82",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|オ。"
- },
- "voice-test2/30f5f443": {
-  "hash": "bcacf3ff2de1",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|か。"
- },
- "voice-test2/595cd17f": {
-  "hash": "ff7eb5b627c4",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「お」"
- },
- "voice-test2/72bc5023": {
-  "hash": "f94d47e86fae",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|カ。"
- },
- "voice-test2/7d5f48c2": {
-  "hash": "fc980b9de286",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「か」"
- },
- "voice-test2/1904d905": {
-  "hash": "bfd72f7c2dd5",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|き。"
- },
- "voice-test2/c8ffdde7": {
-  "hash": "48c5564ac2e4",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|く。"
- },
- "voice-test2/5acb34e5": {
-  "hash": "5dadb8b8330f",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|キ。"
- },
- "voice-test2/596e1aa0": {
-  "hash": "a38e2b4f4f61",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「き」"
- },
- "voice-test2/0ac639c7": {
-  "hash": "348078ac9f8d",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ク。"
- },
- "voice-test2/1d693efe": {
-  "hash": "c3ea38344078",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「く」"
- },
- "voice-test2/10d1a939": {
-  "hash": "cb83a398e0ac",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|け。"
- },
- "voice-test2/53618519": {
-  "hash": "031994b8b57c",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ケ。"
- },
- "voice-test2/c0ccae1b": {
-  "hash": "dc28c785c7c3",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|こ。"
- },
- "voice-test2/398d83bc": {
-  "hash": "7f0418e7d5c1",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「け」"
- },
- "voice-test2/035c89fb": {
-  "hash": "de2f3f31dcd6",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|コ。"
- },
- "voice-test2/fcf1881a": {
-  "hash": "a140dd2d63ca",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「こ」"
- },
- "voice-test2/a8db92dd": {
-  "hash": "c2fb0763de98",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|さ。"
- },
- "voice-test2/eb390ebd": {
-  "hash": "85ea231cab9f",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|サ。"
- },
- "voice-test2/d99779f8": {
-  "hash": "6dddb84fd980",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「さ」"
- },
- "voice-test2/9b66739f": {
-  "hash": "0ffd10d3ff16",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|シ。"
- },
- "voice-test2/58d697bf": {
-  "hash": "e68d16bacff6",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|し。"
- },
- "voice-test2/7d926bf6": {
-  "hash": "bd63a07a342a",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「し」"
- },
- "voice-test2/e0f035f1": {
-  "hash": "cb7c1df30d97",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|す。"
- },
- "voice-test2/22b691d1": {
-  "hash": "0150f75dae9f",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ス。"
- },
- "voice-test2/1d9c6232": {
-  "hash": "85ed02fdcdd5",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「せ」"
- },
- "voice-test2/79a17034": {
-  "hash": "45ac3bd469ac",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「す」"
- },
- "voice-test2/90eb3ad3": {
-  "hash": "bc8e256e491e",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|せ。"
- },
- "voice-test2/d2b196b3": {
-  "hash": "1b5ee1320ee6",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|セ。"
- },
- "voice-test2/78c7bf95": {
-  "hash": "e1bea9f5a055",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|そ。"
- },
- "voice-test2/bb579b75": {
-  "hash": "17e63ac11ebd",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ソ。"
- },
- "voice-test2/f978d410": {
-  "hash": "ca6030d25106",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「そ」"
- },
- "voice-test2/28c2c477": {
-  "hash": "1d3788f9bf83",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|た。"
- },
- "voice-test2/6b52a057": {
-  "hash": "2f650b764989",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|タ。"
- },
- "voice-test2/bd73f86e": {
-  "hash": "becd3c00d7cf",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「た」"
- },
- "voice-test2/715e0fc9": {
-  "hash": "5015444c1ca5",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ち。"
- },
- "voice-test2/b2199729": {
-  "hash": "3cf72ff0cbe5",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|チ。"
- },
- "voice-test2/5d08a8bd": {
-  "hash": "d13485a01eed",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「つ」"
- },
- "voice-test2/d9011d2c": {
-  "hash": "db9e0a46bece",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ち」"
- },
- "voice-test2/df6578b8": {
-  "hash": "f51e6efbeb60",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|つ。"
- },
- "voice-test2/20210018": {
-  "hash": "24c867fc367f",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ツ。"
- },
- "voice-test2/d81c1192": {
-  "hash": "6a1419d1ac8b",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|テ。"
- },
- "voice-test2/97608a32": {
-  "hash": "1b5c3efd3928",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|て。"
- },
- "voice-test2/f9038e23": {
-  "hash": "9ad3335113fa",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「て」"
- },
- "voice-test2/16b09bcc": {
-  "hash": "90570d4cb2d4",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|と。"
- },
- "voice-test2/5835a32c": {
-  "hash": "ecd12305846a",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ト。"
- },
- "voice-test2/dce00c99": {
-  "hash": "af935a7059cd",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「と」"
- },
- "voice-test2/ceabad46": {
-  "hash": "a8f1aecb8a13",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|な。"
- },
- "voice-test2/1030b4a6": {
-  "hash": "da1ba67ff3f3",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ナ。"
- },
- "voice-test2/98db245f": {
-  "hash": "a9a106f81e21",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「な」"
- },
- "voice-test2/323328c3": {
-  "hash": "831f9f7bd141",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ニ。"
- },
- "voice-test2/f0ae2163": {
-  "hash": "68f0b227323e",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|に。"
- },
- "voice-test2/bcdd9ba2": {
-  "hash": "6a25fda58d19",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「に」"
- },
- "voice-test2/aeba8570": {
-  "hash": "e2a847830d8b",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ぬ。"
- },
- "voice-test2/f00d2cd0": {
-  "hash": "09ba23fff5de",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ヌ。"
- },
- "voice-test2/d8bd0625": {
-  "hash": "873dcb8cd8b4",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ね。"
- },
- "voice-test2/7cea02d5": {
-  "hash": "cb43eb1ff534",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ぬ」"
- },
- "voice-test2/1a0fad85": {
-  "hash": "9d010e717bec",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ネ。"
- },
- "voice-test2/98ec6d80": {
-  "hash": "1ca17ca7636f",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ね」"
- },
- "voice-test2/a83a9e4a": {
-  "hash": "4909004ce706",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ノ。"
- },
- "voice-test2/66b596ea": {
-  "hash": "6c7d11d4e179",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|の。"
- },
- "voice-test2/38e51a9b": {
-  "hash": "cad153cebe9e",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「の」"
- },
- "voice-test2/30c8b430": {
-  "hash": "aed5b1ba70f0",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ガ。"
- },
- "voice-test2/ef025850": {
-  "hash": "bfed69646487",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|が。"
- },
- "voice-test2/3d6baff5": {
-  "hash": "82bff140ad57",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「が」"
- },
- "voice-test2/f966c7bb": {
-  "hash": "2e8943ceaab1",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ぎ」"
- },
- "voice-test2/a6fd69ca": {
-  "hash": "8fb08e8647bd",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ぎ。"
- },
- "voice-test2/e6cf2884": {
-  "hash": "bbf475c86cb0",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ぐ。"
- },
- "voice-test2/e8c3c5aa": {
-  "hash": "516910ab8659",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ギ。"
- },
- "voice-test2/295f0464": {
-  "hash": "22898127619b",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|グ。"
- },
- "voice-test2/1d8b1911": {
-  "hash": "3d04540020bb",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ぐ」"
- },
- "voice-test2/e15a15de": {
-  "hash": "697c2f361a44",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ゲ。"
- },
- "voice-test2/9eca39fe": {
-  "hash": "7485b3611593",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|げ。"
- },
- "voice-test2/d8ef10d7": {
-  "hash": "107014429cf2",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「げ」"
- },
- "voice-test2/c168ee08": {
-  "hash": "5cb54cb1a8de",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ゴ。"
- },
- "voice-test2/7ed91228": {
-  "hash": "37169faf3db5",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ご。"
- },
- "voice-test2/bd950f4d": {
-  "hash": "65755137908b",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ご」"
- },
- "voice-test2/7963ff82": {
-  "hash": "23190325382f",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ザ。"
- },
- "voice-test2/36d423a2": {
-  "hash": "766c2de235b5",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ざ。"
- },
- "voice-test2/598ff4b3": {
-  "hash": "e10d5bc560f1",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ざ」"
- },
- "voice-test2/f8b4111c": {
-  "hash": "f2813f6a7e29",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ジ。"
- },
- "voice-test2/b6edb53c": {
-  "hash": "94a65e138477",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|じ。"
- },
- "voice-test2/3d9ed329": {
-  "hash": "d1c8575f42ac",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「じ」"
- },
- "voice-test2/6ee8c6b6": {
-  "hash": "326da15d7643",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ず。"
- },
- "voice-test2/b0af2296": {
-  "hash": "2488eba58971",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ズ。"
- },
- "voice-test2/f999eaef": {
-  "hash": "680c7ac56bde",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ず」"
- },
- "voice-test2/4ec53ee0": {
-  "hash": "2815f7152d60",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ぜ。"
- },
- "voice-test2/91551ac0": {
-  "hash": "037390b0595c",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ゼ。"
- },
- "voice-test2/dd766965": {
-  "hash": "4d6bb2fc9cc8",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ぜ」"
- },
- "voice-test2/06f2b05a": {
-  "hash": "ac2bdc41f5d3",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ぞ。"
- },
- "voice-test2/48b90c3a": {
-  "hash": "c1ce3a3b625c",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ゾ。"
- },
- "voice-test2/9971812b": {
-  "hash": "9f7161399101",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ぞ」"
- },
- "voice-test2/475b8f14": {
-  "hash": "34efaf9f91a9",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|だ。"
- },
- "voice-test2/88171674": {
-  "hash": "c92a8d5f8aba",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ダ。"
- },
- "voice-test2/bcfeb281": {
-  "hash": "548d4994fa38",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「だ」"
- },
- "voice-test2/78f9ca47": {
-  "hash": "38758d5077cb",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ぢ」"
- },
- "voice-test2/401227ee": {
-  "hash": "be7949570e2d",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ヂ。"
- },
- "voice-test2/febf808e": {
-  "hash": "bea8c7dc1f8d",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ぢ。"
- },
- "voice-test2/790b1368": {
-  "hash": "c73faad84507",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「づ」"
- },
- "voice-test2/49f120cd": {
-  "hash": "ff8a38f77255",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ヅ。"
- },
- "voice-test2/0967f96d": {
-  "hash": "4533fe14872a",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|づ。"
- },
- "voice-test2/b962fe4f": {
-  "hash": "af1bb68a2fdf",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|で。"
- },
- "voice-test2/1d060566": {
-  "hash": "df9d151cba35",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「で」"
- },
- "voice-test2/fa1e85af": {
-  "hash": "7cc1b1e90e8b",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|デ。"
- },
- "voice-test2/40b31c81": {
-  "hash": "8aa0de2b2130",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ど。"
- },
- "voice-test2/18e2a9a4": {
-  "hash": "facb50aefcf3",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ど」"
- },
- "voice-test2/823823e1": {
-  "hash": "e21a3cab6937",
-  "text": "ja@ja-JP-Chirp3-HD-Aoede|ド。"
+ "hiragana-1/4dc771f1": {
+  "hash": "7059f35c4800",
+  "text": "ja|カ。"
+ },
+ "hiragana-1/53d8c484": {
+  "hash": "22472397255b",
+  "text": "ja|ア。"
+ },
+ "hiragana-1/23f7513c": {
+  "hash": "3ea00675faa1",
+  "text": "ja|オ。"
+ },
+ "hiragana-1/dbf262b6": {
+  "hash": "2f02cba29495",
+  "text": "ja|エ。"
+ },
+ "hiragana-1/a3ddbfa2": {
+  "hash": "3d7186333739",
+  "text": "ja|イ。"
+ },
+ "hiragana-1/ec79ce28": {
+  "hash": "fce1caf270ba",
+  "text": "ja|ウ。"
+ },
+ "hiragana-1/cde1038b": {
+  "hash": "69d79888ef12",
+  "text": "ja|ケ。"
+ },
+ "hiragana-1/1de5fea9": {
+  "hash": "b7d0cdb3ba3b",
+  "text": "ja|コ。"
+ },
+ "hiragana-1/95cc6077": {
+  "hash": "8a646dd97f88",
+  "text": "ja|キ。"
+ },
+ "hiragana-1/e5d15b95": {
+  "hash": "cf39487fa945",
+  "text": "ja|ク。"
+ },
+ "hiragana-1/b5efe84d": {
+  "hash": "8685b72a133d",
+  "text": "ja|シ。"
+ },
+ "hiragana-1/65eaed2f": {
+  "hash": "30401fbca05a",
+  "text": "ja|サ。"
+ },
+ "hiragana-1/ee048b61": {
+  "hash": "d52952039772",
+  "text": "ja|セ。"
+ },
+ "hiragana-1/360979e7": {
+  "hash": "ceee92539421",
+  "text": "ja|ソ。"
+ },
+ "hiragana-1/9dff9043": {
+  "hash": "6665f33f8a55",
+  "text": "ja|ス。"
+ },
+ "hiragana-1/860e7505": {
+  "hash": "556dff5fc96c",
+  "text": "ja|タ。"
+ },
+ "hiragana-1/6f28f17b": {
+  "hash": "484a717b5e7e",
+  "text": "ja|チ。"
+ },
+ "hiragana-1/e5306702": {
+  "hash": "b864f3848325",
+  "text": "ja|ツ。"
+ },
+ "hiragana-1/8f4c7951": {
+  "hash": "d451fa8024fa",
+  "text": "ja|ニ。"
+ },
+ "hiragana-1/2d355588": {
+  "hash": "86cc032ec4fc",
+  "text": "ja|テ。"
+ },
+ "hiragana-1/6549f89c": {
+  "hash": "9d68f30857f4",
+  "text": "ja|ナ。"
+ },
+ "hiragana-1/1d450a16": {
+  "hash": "c444abc0f411",
+  "text": "ja|ト。"
+ },
+ "hiragana-1/b54ef3ba": {
+  "hash": "5c36d4810dd5",
+  "text": "ja|ヌ。"
+ },
+ "hiragana-1/d75167d7": {
+  "hash": "f5e126fb7acf",
+  "text": "ja|ネ。"
+ },
+ "hiragana-1/fd53e240": {
+  "hash": "ef0b4acd3642",
+  "text": "ja|ノ。"
+ },
+ "hiragana-1/bbcedae0": {
+  "hash": "1abf93213c70",
+  "text": "ja|ギ。"
+ },
+ "hiragana-1/73c9ec5a": {
+  "hash": "2554b548a2fd",
+  "text": "ja|ガ。"
+ },
+ "hiragana-1/ac10ef6e": {
+  "hash": "b7ffe945e4b0",
+  "text": "ja|グ。"
+ },
+ "hiragana-1/f3e37df4": {
+  "hash": "71483fa74764",
+  "text": "ja|ゲ。"
+ },
+ "hiragana-1/43e87912": {
+  "hash": "c42d1208d970",
+  "text": "ja|ゴ。"
+ },
+ "hiragana-1/8bed6798": {
+  "hash": "9f9f43c40986",
+  "text": "ja|ザ。"
+ },
+ "hiragana-1/7bfd1c26": {
+  "hash": "1d91295c09fc",
+  "text": "ja|ジ。"
+ },
+ "hiragana-1/c4020aac": {
+  "hash": "c923d084b208",
+  "text": "ja|ズ。"
+ },
+ "hiragana-1/5c0bf450": {
+  "hash": "2d9e35ba9792",
+  "text": "ja|ゾ。"
+ },
+ "hiragana-1/140705ca": {
+  "hash": "d90bbc5e0824",
+  "text": "ja|ゼ。"
+ },
+ "hiragana-1/4d58dd5e": {
+  "hash": "66af23ec13e1",
+  "text": "ja|ダ。"
+ },
+ "hiragana-1/952b6be4": {
+  "hash": "0cd5ea7a3871",
+  "text": "ja|ヂ。"
+ },
+ "hiragana-1/0732db1f": {
+  "hash": "4dab4bebe489",
+  "text": "ja|ヅ。"
+ },
+ "hiragana-1/5737d63d": {
+  "hash": "3a99715e77f8",
+  "text": "ja|デ。"
+ },
+ "hiragana-1/3f477e33": {
+  "hash": "31bd4252055a",
+  "text": "ja|ド。"
  }
 }
