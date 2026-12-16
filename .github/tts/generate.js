@@ -41,7 +41,9 @@ const VOICES = {};
 const voice = VOICES.ja.voice + ' / ' + VOICES.zh.voice;
 const rate = VOICES.ja.rate + ' / ' + VOICES.zh.rate;
 function xmlEsc(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;'); }
-function langOf(line) { const m = line.match(/^(ja|zh)\|(.*)$/s); return m ? { lang: m[1], body: m[2] } : { lang: 'zh', body: line }; }
+// 也可以寫 ja@聲音名稱|句子，只有這一句換聲音（用來比較聲音）
+function langOf(line) { const m = line.match(/^(ja|zh)(?:@([\w-]+))?\|(.*)$/s); return m ? { lang: m[1], vo: m[2] || '', body: m[3] } : { lang: 'zh', vo: '', body: line }; }
+function voiceFor(it) { const V = VOICES[it.lang]; return it.vo ? { voice: it.vo, rate: V.rate, gain: /Chirp3/.test(it.vo) ? 0 : V.gain } : V; }
 
 // ---- 規則 ----
 const custom = parseCustomRules(readText('破音字規則.txt'));
@@ -85,9 +87,9 @@ function readLines(fileLabel, content, folder) {
     if (!text) { errors.push(`${fileLabel} 第 ${i + 1} 行「${name}」沒有文字`); return; }
     if (seen.has(name)) return; // 同一句出現兩次，只錄一次
     seen.add(name);
-    const { lang, body } = langOf(text);
+    const { lang, vo, body } = langOf(text);
     const ssml = lang === 'ja' ? `<speak>${xmlEsc(body)}</speak>` : buildSSML(body, rules);
-    items.push({ name, text, lang, folder: folder || '', ssml, ann: lang === 'ja' ? { chars: [...text], ann: [] } : annotate(text, rules) });
+    items.push({ name, text, lang, vo, folder: folder || '', ssml, ann: lang === 'ja' ? { chars: [...text], ann: [] } : annotate(text, rules) });
   });
 }
 readLines('題目.txt', readText('題目.txt'), '');
@@ -102,8 +104,7 @@ if (fs.existsSync(QDIR)) {
 if (errors.length) fail('題目.txt 有錯：\n' + errors.join('\n'));
 
 // ---- 產生音檔 ----
-async function synth(ssml, lang) {
-  const V = VOICES[lang];
+async function synth(ssml, V) {
   const body = {
     input: { ssml },
     voice: { languageCode: V.voice.split('-').slice(0, 2).join('-'), name: V.voice },
@@ -172,7 +173,7 @@ document.addEventListener('play',function(e){document.querySelectorAll('audio').
   const failures = [];
   const todo = [];
   for (const it of items) {
-    const hash = crypto.createHash('sha1').update(JSON.stringify([VOICES[it.lang].voice, VOICES[it.lang].rate, VOICES[it.lang].gain, it.ssml])).digest('hex').slice(0, 12);
+    const hash = crypto.createHash('sha1').update(JSON.stringify(it.vo ? [it.vo, voiceFor(it).rate, voiceFor(it).gain, it.ssml] : [VOICES[it.lang].voice, VOICES[it.lang].rate, VOICES[it.lang].gain, it.ssml])).digest('hex').slice(0, 12);
     const file = path.join(AUDIO_DIR, it.name + '.mp3');
     if (manifest[it.name] && manifest[it.name].hash === hash && fs.existsSync(file)) { kept++; continue; }
     todo.push({ it, hash, file });
@@ -183,7 +184,7 @@ document.addEventListener('play',function(e){document.querySelectorAll('audio').
     while (!stopAll && next < todo.length) {
       const { it, hash, file } = todo[next++];
       try {
-        const buf = await synth(it.ssml, it.lang);
+        const buf = await synth(it.ssml, voiceFor(it));
         fs.mkdirSync(path.dirname(file), { recursive: true });
         fs.writeFileSync(file, buf);
         manifest[it.name] = { hash, text: it.text };
@@ -192,7 +193,7 @@ document.addEventListener('play',function(e){document.querySelectorAll('audio').
       } catch (e) {
         failures.push(`${it.name}：${e.message}`);
         console.error(`✗ ${it.name}：${e.message}`);
-        if (/（40[03]）/.test(e.message)) stopAll = true; // 金鑰或權限問題，後面也會失敗
+        if (/（403）/.test(e.message)) stopAll = true; // 金鑰或權限問題，後面也會失敗
       }
     }
   }

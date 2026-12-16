@@ -1,0 +1,21 @@
+# 比較日文聲音用：同樣的字，用四種女聲各錄一次
+ja@ja-JP-Wavenet-A|ありがとう
+ja@ja-JP-Wavenet-A|いただきます
+ja@ja-JP-Wavenet-A|こんにちは
+ja@ja-JP-Wavenet-A|おいしい
+ja@ja-JP-Wavenet-A|かわいい
+ja@ja-JP-Neural2-B|ありがとう
+ja@ja-JP-Neural2-B|いただきます
+ja@ja-JP-Neural2-B|こんにちは
+ja@ja-JP-Neural2-B|おいしい
+ja@ja-JP-Neural2-B|かわいい
+ja@ja-JP-Chirp3-HD-Aoede|ありがとう
+ja@ja-JP-Chirp3-HD-Aoede|いただきます
+ja@ja-JP-Chirp3-HD-Aoede|こんにちは
+ja@ja-JP-Chirp3-HD-Aoede|おいしい
+ja@ja-JP-Chirp3-HD-Aoede|かわいい
+ja@ja-JP-Chirp3-HD-Kore|ありがとう
+ja@ja-JP-Chirp3-HD-Kore|いただきます
+ja@ja-JP-Chirp3-HD-Kore|こんにちは
+ja@ja-JP-Chirp3-HD-Kore|おいしい
+ja@ja-JP-Chirp3-HD-Kore|かわいい
