@@ -329,6 +329,11 @@ function buildSteps(P){
     S.push({v:{type:'all', lit:j}, say:[['ja',it.k]], gap:300, row:-1});
   });
   S.push({v:{type:'done'}, say:[['zh','太棒了！第一部分完成了。']], gap:0, row:-1});
+  // 單獨一個平假名：Google 的日文聲音有時會念成無聲，所以「念的時候」改用同音的片假名加句號（畫面不變）
+  S.forEach(function(st){ st.say = st.say.map(function(sg){
+    if(sg[0] === 'ja' && sg[1].length === 1 && /[\u3041-\u3096]/.test(sg[1])) return ['ja', String.fromCharCode(sg[1].charCodeAt(0) + 0x60) + '。'];
+    return sg;
+  }); });
   return S;
 }
 /* ======================= DATA-END ======================= */
