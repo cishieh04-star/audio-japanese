@@ -726,5 +726,485 @@
  "hiragana-1/23e35c03": {
   "hash": "bcc929fe444c",
   "text": "ja|ど"
+ },
+ "voice-test2/1ee3cb98": {
+  "hash": "0dc87955987b",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|い。"
+ },
+ "voice-test2/397b7767": {
+  "hash": "741bc1fe9333",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「あ」"
+ },
+ "voice-test2/60aa2778": {
+  "hash": "56eeacd9bfc7",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|イ。"
+ },
+ "voice-test2/80cdaf4e": {
+  "hash": "719aff34f598",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ア。"
+ },
+ "voice-test2/1d57f5dd": {
+  "hash": "6f80fdd2d2ee",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「い」"
+ },
+ "voice-test2/3f07536e": {
+  "hash": "34cc80c245c0",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|あ。"
+ },
+ "voice-test2/56f86eac": {
+  "hash": "7145c6cc71b1",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|え。"
+ },
+ "voice-test2/18a538f2": {
+  "hash": "8583613a8009",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ウ。"
+ },
+ "voice-test2/98beca8c": {
+  "hash": "6e58c95810dd",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|エ。"
+ },
+ "voice-test2/d6dedd12": {
+  "hash": "64c44bb60c04",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|う。"
+ },
+ "voice-test2/b9853b43": {
+  "hash": "b84d629a2f2a",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「う」"
+ },
+ "voice-test2/9d61b9b9": {
+  "hash": "81a9a48dc217",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「え」"
+ },
+ "voice-test2/0e5c6026": {
+  "hash": "c0736d2444cb",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|お。"
+ },
+ "voice-test2/50ec3c06": {
+  "hash": "f330621bca82",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|オ。"
+ },
+ "voice-test2/30f5f443": {
+  "hash": "bcacf3ff2de1",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|か。"
+ },
+ "voice-test2/595cd17f": {
+  "hash": "ff7eb5b627c4",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「お」"
+ },
+ "voice-test2/72bc5023": {
+  "hash": "f94d47e86fae",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|カ。"
+ },
+ "voice-test2/7d5f48c2": {
+  "hash": "fc980b9de286",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「か」"
+ },
+ "voice-test2/1904d905": {
+  "hash": "bfd72f7c2dd5",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|き。"
+ },
+ "voice-test2/c8ffdde7": {
+  "hash": "48c5564ac2e4",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|く。"
+ },
+ "voice-test2/5acb34e5": {
+  "hash": "5dadb8b8330f",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|キ。"
+ },
+ "voice-test2/596e1aa0": {
+  "hash": "a38e2b4f4f61",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「き」"
+ },
+ "voice-test2/0ac639c7": {
+  "hash": "348078ac9f8d",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ク。"
+ },
+ "voice-test2/1d693efe": {
+  "hash": "c3ea38344078",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「く」"
+ },
+ "voice-test2/10d1a939": {
+  "hash": "cb83a398e0ac",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|け。"
+ },
+ "voice-test2/53618519": {
+  "hash": "031994b8b57c",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ケ。"
+ },
+ "voice-test2/c0ccae1b": {
+  "hash": "dc28c785c7c3",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|こ。"
+ },
+ "voice-test2/398d83bc": {
+  "hash": "7f0418e7d5c1",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「け」"
+ },
+ "voice-test2/035c89fb": {
+  "hash": "de2f3f31dcd6",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|コ。"
+ },
+ "voice-test2/fcf1881a": {
+  "hash": "a140dd2d63ca",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「こ」"
+ },
+ "voice-test2/a8db92dd": {
+  "hash": "c2fb0763de98",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|さ。"
+ },
+ "voice-test2/eb390ebd": {
+  "hash": "85ea231cab9f",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|サ。"
+ },
+ "voice-test2/d99779f8": {
+  "hash": "6dddb84fd980",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「さ」"
+ },
+ "voice-test2/9b66739f": {
+  "hash": "0ffd10d3ff16",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|シ。"
+ },
+ "voice-test2/58d697bf": {
+  "hash": "e68d16bacff6",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|し。"
+ },
+ "voice-test2/7d926bf6": {
+  "hash": "bd63a07a342a",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「し」"
+ },
+ "voice-test2/e0f035f1": {
+  "hash": "cb7c1df30d97",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|す。"
+ },
+ "voice-test2/22b691d1": {
+  "hash": "0150f75dae9f",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ス。"
+ },
+ "voice-test2/1d9c6232": {
+  "hash": "85ed02fdcdd5",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「せ」"
+ },
+ "voice-test2/79a17034": {
+  "hash": "45ac3bd469ac",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「す」"
+ },
+ "voice-test2/90eb3ad3": {
+  "hash": "bc8e256e491e",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|せ。"
+ },
+ "voice-test2/d2b196b3": {
+  "hash": "1b5ee1320ee6",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|セ。"
+ },
+ "voice-test2/78c7bf95": {
+  "hash": "e1bea9f5a055",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|そ。"
+ },
+ "voice-test2/bb579b75": {
+  "hash": "17e63ac11ebd",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ソ。"
+ },
+ "voice-test2/f978d410": {
+  "hash": "ca6030d25106",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「そ」"
+ },
+ "voice-test2/28c2c477": {
+  "hash": "1d3788f9bf83",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|た。"
+ },
+ "voice-test2/6b52a057": {
+  "hash": "2f650b764989",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|タ。"
+ },
+ "voice-test2/bd73f86e": {
+  "hash": "becd3c00d7cf",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「た」"
+ },
+ "voice-test2/715e0fc9": {
+  "hash": "5015444c1ca5",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ち。"
+ },
+ "voice-test2/b2199729": {
+  "hash": "3cf72ff0cbe5",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|チ。"
+ },
+ "voice-test2/5d08a8bd": {
+  "hash": "d13485a01eed",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「つ」"
+ },
+ "voice-test2/d9011d2c": {
+  "hash": "db9e0a46bece",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ち」"
+ },
+ "voice-test2/df6578b8": {
+  "hash": "f51e6efbeb60",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|つ。"
+ },
+ "voice-test2/20210018": {
+  "hash": "24c867fc367f",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ツ。"
+ },
+ "voice-test2/d81c1192": {
+  "hash": "6a1419d1ac8b",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|テ。"
+ },
+ "voice-test2/97608a32": {
+  "hash": "1b5c3efd3928",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|て。"
+ },
+ "voice-test2/f9038e23": {
+  "hash": "9ad3335113fa",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「て」"
+ },
+ "voice-test2/16b09bcc": {
+  "hash": "90570d4cb2d4",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|と。"
+ },
+ "voice-test2/5835a32c": {
+  "hash": "ecd12305846a",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ト。"
+ },
+ "voice-test2/dce00c99": {
+  "hash": "af935a7059cd",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「と」"
+ },
+ "voice-test2/ceabad46": {
+  "hash": "a8f1aecb8a13",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|な。"
+ },
+ "voice-test2/1030b4a6": {
+  "hash": "da1ba67ff3f3",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ナ。"
+ },
+ "voice-test2/98db245f": {
+  "hash": "a9a106f81e21",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「な」"
+ },
+ "voice-test2/323328c3": {
+  "hash": "831f9f7bd141",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ニ。"
+ },
+ "voice-test2/f0ae2163": {
+  "hash": "68f0b227323e",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|に。"
+ },
+ "voice-test2/bcdd9ba2": {
+  "hash": "6a25fda58d19",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「に」"
+ },
+ "voice-test2/aeba8570": {
+  "hash": "e2a847830d8b",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ぬ。"
+ },
+ "voice-test2/f00d2cd0": {
+  "hash": "09ba23fff5de",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ヌ。"
+ },
+ "voice-test2/d8bd0625": {
+  "hash": "873dcb8cd8b4",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ね。"
+ },
+ "voice-test2/7cea02d5": {
+  "hash": "cb43eb1ff534",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ぬ」"
+ },
+ "voice-test2/1a0fad85": {
+  "hash": "9d010e717bec",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ネ。"
+ },
+ "voice-test2/98ec6d80": {
+  "hash": "1ca17ca7636f",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ね」"
+ },
+ "voice-test2/a83a9e4a": {
+  "hash": "4909004ce706",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ノ。"
+ },
+ "voice-test2/66b596ea": {
+  "hash": "6c7d11d4e179",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|の。"
+ },
+ "voice-test2/38e51a9b": {
+  "hash": "cad153cebe9e",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「の」"
+ },
+ "voice-test2/30c8b430": {
+  "hash": "aed5b1ba70f0",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ガ。"
+ },
+ "voice-test2/ef025850": {
+  "hash": "bfed69646487",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|が。"
+ },
+ "voice-test2/3d6baff5": {
+  "hash": "82bff140ad57",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「が」"
+ },
+ "voice-test2/f966c7bb": {
+  "hash": "2e8943ceaab1",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ぎ」"
+ },
+ "voice-test2/a6fd69ca": {
+  "hash": "8fb08e8647bd",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ぎ。"
+ },
+ "voice-test2/e6cf2884": {
+  "hash": "bbf475c86cb0",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ぐ。"
+ },
+ "voice-test2/e8c3c5aa": {
+  "hash": "516910ab8659",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ギ。"
+ },
+ "voice-test2/295f0464": {
+  "hash": "22898127619b",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|グ。"
+ },
+ "voice-test2/1d8b1911": {
+  "hash": "3d04540020bb",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ぐ」"
+ },
+ "voice-test2/e15a15de": {
+  "hash": "697c2f361a44",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ゲ。"
+ },
+ "voice-test2/9eca39fe": {
+  "hash": "7485b3611593",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|げ。"
+ },
+ "voice-test2/d8ef10d7": {
+  "hash": "107014429cf2",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「げ」"
+ },
+ "voice-test2/c168ee08": {
+  "hash": "5cb54cb1a8de",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ゴ。"
+ },
+ "voice-test2/7ed91228": {
+  "hash": "37169faf3db5",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ご。"
+ },
+ "voice-test2/bd950f4d": {
+  "hash": "65755137908b",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ご」"
+ },
+ "voice-test2/7963ff82": {
+  "hash": "23190325382f",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ザ。"
+ },
+ "voice-test2/36d423a2": {
+  "hash": "766c2de235b5",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ざ。"
+ },
+ "voice-test2/598ff4b3": {
+  "hash": "e10d5bc560f1",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ざ」"
+ },
+ "voice-test2/f8b4111c": {
+  "hash": "f2813f6a7e29",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ジ。"
+ },
+ "voice-test2/b6edb53c": {
+  "hash": "94a65e138477",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|じ。"
+ },
+ "voice-test2/3d9ed329": {
+  "hash": "d1c8575f42ac",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「じ」"
+ },
+ "voice-test2/6ee8c6b6": {
+  "hash": "326da15d7643",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ず。"
+ },
+ "voice-test2/b0af2296": {
+  "hash": "2488eba58971",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ズ。"
+ },
+ "voice-test2/f999eaef": {
+  "hash": "680c7ac56bde",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ず」"
+ },
+ "voice-test2/4ec53ee0": {
+  "hash": "2815f7152d60",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ぜ。"
+ },
+ "voice-test2/91551ac0": {
+  "hash": "037390b0595c",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ゼ。"
+ },
+ "voice-test2/dd766965": {
+  "hash": "4d6bb2fc9cc8",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ぜ」"
+ },
+ "voice-test2/06f2b05a": {
+  "hash": "ac2bdc41f5d3",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ぞ。"
+ },
+ "voice-test2/48b90c3a": {
+  "hash": "c1ce3a3b625c",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ゾ。"
+ },
+ "voice-test2/9971812b": {
+  "hash": "9f7161399101",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ぞ」"
+ },
+ "voice-test2/475b8f14": {
+  "hash": "34efaf9f91a9",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|だ。"
+ },
+ "voice-test2/88171674": {
+  "hash": "c92a8d5f8aba",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ダ。"
+ },
+ "voice-test2/bcfeb281": {
+  "hash": "548d4994fa38",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「だ」"
+ },
+ "voice-test2/78f9ca47": {
+  "hash": "38758d5077cb",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ぢ」"
+ },
+ "voice-test2/401227ee": {
+  "hash": "be7949570e2d",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ヂ。"
+ },
+ "voice-test2/febf808e": {
+  "hash": "bea8c7dc1f8d",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ぢ。"
+ },
+ "voice-test2/790b1368": {
+  "hash": "c73faad84507",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「づ」"
+ },
+ "voice-test2/49f120cd": {
+  "hash": "ff8a38f77255",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ヅ。"
+ },
+ "voice-test2/0967f96d": {
+  "hash": "4533fe14872a",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|づ。"
+ },
+ "voice-test2/b962fe4f": {
+  "hash": "af1bb68a2fdf",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|で。"
+ },
+ "voice-test2/1d060566": {
+  "hash": "df9d151cba35",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「で」"
+ },
+ "voice-test2/fa1e85af": {
+  "hash": "7cc1b1e90e8b",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|デ。"
+ },
+ "voice-test2/40b31c81": {
+  "hash": "8aa0de2b2130",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ど。"
+ },
+ "voice-test2/18e2a9a4": {
+  "hash": "facb50aefcf3",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|「ど」"
+ },
+ "voice-test2/823823e1": {
+  "hash": "e21a3cab6937",
+  "text": "ja@ja-JP-Chirp3-HD-Aoede|ド。"
  }
 }
